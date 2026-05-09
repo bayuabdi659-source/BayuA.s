@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio Bayu Abdi Satria</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    body{
+      font-family: 'Montserrat', sans-serif;
+      background: #f1f3f6;
+      color:#222;
+    }
+
+    .navbar{
+      background:white;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .navbar-brand{
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(to bottom,#ffffff,#eef2f7);
+      padding:40px 20px;
+    }
+
+    .hero h1{
+      font-size:70px;
+      font-weight:700;
+    }
+
+    .hero span{
+      color:#0d6efd;
+    }
+
+    .hero p{
+      max-width:700px;
+      margin:auto;
+      margin-top:20px;
+      line-height:1.9;
+      color:#555;
+    }
+
+    .btn-custom{
+      margin-top:25px;
+      padding:12px 28px;
+      border:none;
+      border-radius:30px;
+      background:#0d6efd;
+      color:white;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    .btn-custom:hover{
+      background:#084298;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-weight:700;
+    }
+
+    .section-title p{
+      color:#666;
+    }
+
+    .project-card{
+      background:white;
+      border-radius:20px;
+      padding:30px;
+      height:100%;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .project-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .project-card h4{
+      margin-top:15px;
+      font-weight:700;
+    }
+
+    .tag{
+      display:inline-block;
+      padding:6px 14px;
+      background:#e7f1ff;
+      color:#0d6efd;
+      border-radius:20px;
+      font-size:13px;
+      font-weight:600;
+    }
+
+    .skill-box{
+      background:white;
+      padding:25px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+      text-align:center;
+    }
+
+    .skill-box h5{
+      margin-top:15px;
+      font-weight:600;
+    }
+
+    .quote{
+      background:#0d6efd;
+      color:white;
+      padding:80px 20px;
+      text-align:center;
+      margin-top:80px;
+    }
+
+    .quote h3{
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      font-weight:600;
+    }
+
+    footer{
+      background:white;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+      color:#666;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:45px;
+      }
+
+      .hero{
+        min-height:auto;
+        padding-top:100px;
+        padding-bottom:100px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        BAYU PORTFOLIO
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+
+    <div class="container">
+
+      <small class="text-uppercase text-secondary">
+        Website Personal Mahasiswa
+      </small>
+
+      <h1>
+        Bayu <span>Abdi Satria</span>
+      </h1>
+
+      <h5 class="text-secondary mt-3">
+        D3 Manajemen Informatika • 25110228
+      </h5>
+
+      <p>
+        Saya merupakan mahasiswa yang memiliki minat dalam bidang
+        pengembangan website, desain antarmuka, dan teknologi digital.
+        Saya suka menciptakan tampilan web yang modern, responsif,
+        dan nyaman digunakan di berbagai perangkat.
+      </p>
+
+      <button class="btn-custom">
+        Explore Portfolio
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Project -->
+  <section class="py-5">
+
+    <div class="container">
+
+      <div class="section-title">
+        <h2>My Projects</h2>
+        <p>Beberapa hasil latihan dan project yang pernah saya kerjakan</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              HTML CSS
+            </span>
+
+            <h4>Company Profile Website</h4>
+
+            <p class="text-muted mt-3">
+              Website profil perusahaan sederhana dengan desain elegan,
+              responsive layout, dan navigasi modern.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              Bootstrap
+            </span>
+
+            <h4>Modern News Portal</h4>
+
+            <p class="text-muted mt-3">
+              Portal berita online menggunakan Bootstrap 5 dengan
+              sistem grid dan typography modern.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              UI Design
+            </span>
+
+            <h4>Mobile App Prototype</h4>
+
+            <p class="text-muted mt-3">
+              Prototype desain aplikasi mobile menggunakan Figma
+              dengan konsep clean dan minimalis.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              Database
+            </span>
+
+            <h4>Student Data System</h4>
+
+            <p class="text-muted mt-3">
+              Perancangan database mahasiswa menggunakan MySQL
+              dan ERD untuk kebutuhan sistem informasi.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              JavaScript
+            </span>
+
+            <h4>Interactive Landing Page</h4>
+
+            <p class="text-muted mt-3">
+              Landing page interaktif dengan animasi sederhana
+              dan tampilan yang menarik untuk pengguna.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-4">
+
+          <div class="project-card">
+
+            <span class="tag">
+              Upcoming
+            </span>
+
+            <h4>E-Commerce Design</h4>
+
+            <p class="text-muted mt-3">
+              Konsep desain toko online modern dengan fitur
+              katalog produk dan keranjang belanja.
+            </p>
+
+            <p class="text-secondary">
+              Bayu Abdi Satria • 25110228
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Skill -->
+  <section class="container py-5">
+
+    <div class="section-title">
+      <h2>Skills</h2>
+      <p>Kemampuan yang sedang saya pelajari dan kembangkan</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="skill-box">
+          <h5>HTML & CSS</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box">
+          <h5>Bootstrap 5</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box">
+          <h5>JavaScript</h5>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="skill-box">
+          <h5>UI/UX Design</h5>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Quote -->
+  <section class="quote">
+
+    <h3>
+      "Proses belajar adalah langkah penting untuk menciptakan
+      ide baru dan menjadi pribadi yang terus berkembang."
+    </h3>
+
+    <p class="mt-4">
+      — Bayu Abdi Satria • 25110228
+    </p>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Bayu Abdi Satria • 25110228 • Personal Portfolio Website
+  </footer>
+
+</body>
+</html>
